@@ -15,6 +15,7 @@ import {
   toolsLabel,
   tools,
   larakube,
+  larakubeCloud,
   skills,
   experience,
   testimonials,
@@ -293,6 +294,40 @@ const jsonLd = {
         </div>
       </section>
       <!-- LaraKube -->
+      <section class="section lkc" id="larakube-cloud" aria-labelledby="lkc-title">
+        <div class="wrap">
+          <div class="lk-head">
+            <div>
+              <p class="label">{larakubeCloud.label}</p>
+              <h2 class="h2" id="lkc-title">{larakubeCloud.title}</h2>
+              <p class="lkc-actions">
+                <a class="btn btn--dark" href={larakubeCloud.url} target="_blank" rel="noopener">
+                  Open cloud.larakube.app
+                  <Lucide name="arrow-right" size={16} />
+                </a>
+              </p>
+            </div>
+            <div class="lk-why">
+              <p class="lead lk-problem">{larakubeCloud.lede}</p>
+              <ul class="lkc-list">
+                {larakubeCloud.highlights.map((h) => <li>{h}</li>)}
+              </ul>
+            </div>
+          </div>
+          <ul class="facts lkc-facts">
+            {larakubeCloud.facts.map((f) => (
+              <li class="fact">
+                <p class="fact-big">{f.big}</p>
+                <p>{f.text}</p>
+              </li>
+            ))}
+          </ul>
+          <ul class="chips lkc-stack" aria-label="LaraKube Cloud tech stack">
+            {larakubeCloud.stack.map((t) => <Chip item={t} />)}
+          </ul>
+        </div>
+      </section>
+
       <section class="section" id="larakube" aria-labelledby="lk-title">
         <div class="wrap">
           <div class="lk-head">

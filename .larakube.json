@@ -48,7 +48,10 @@
             "tunnel": null,
             "securityAudit": null,
             "ciVpn": false,
-            "proxied": false
+            "proxied": false,
+            "gitRemote": null,
+            "ciPlatform": null,
+            "teaLogin": null
         },
         "production": {
             "ingress": "traefik",
@@ -86,7 +89,10 @@
                 "trivy": true
             },
             "ciVpn": false,
-            "proxied": false
+            "proxied": false,
+            "gitRemote": null,
+            "ciPlatform": null,
+            "teaLogin": null
         }
     },
     "githubActions": true,

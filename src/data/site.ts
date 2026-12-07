@@ -21,7 +21,7 @@ export const person = {
 
 export const nav = [
   { label: 'Clients', href: '#testimonials' },
-  { label: 'LaraKube Desktop', href: '#larakube' },
+  { label: 'LaraKube', href: '#larakube-cloud' },
   { label: 'Skills', href: '#skills' },
   { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
@@ -32,8 +32,8 @@ export const hero = {
   headline: 'I build the platform your Laravel app',
   headlineAccent: 'runs on.',
   lede:
-    "I'm James, a backend engineer with 6+ years of Laravel and PHP behind me. Most recently I ran a 7-API integration platform solo at MCM Retail Group. I also build LaraKube Desktop, an open-source tool that provisions servers with OpenTofu and runs Laravel apps on k3s.",
-  primary: { label: 'Read the LaraKube Desktop story', href: '#larakube' },
+    "I'm James, a backend engineer with 6+ years of Laravel and PHP behind me. Most recently I ran a 7-API integration platform solo at MCM Retail Group, then built and launched LaraKube Cloud, a SaaS that installs self-hosted apps on Kubernetes in one click.",
+  primary: { label: 'See LaraKube Cloud', href: '#larakube-cloud' },
   secondary: { label: 'github.com/luchtech', href: 'https://github.com/luchtech' },
   status: 'Open to remote backend and platform roles',
   // Terminal rows. Wrap a word in **double asterisks** to highlight it.
@@ -228,6 +228,42 @@ export const larakube = {
   ],
 };
 
+export const larakubeCloud = {
+  label: 'Shipped · live in beta',
+  title: 'LaraKube Cloud: self-hosted apps in one click, from the browser',
+  lede:
+    'The hosted SaaS version of LaraKube, for teams that never open a terminal. A team connects its own Google Cloud account, picks an app from the store, and LaraKube Cloud provisions a hardened k3s server and installs it, with live progress, team invites and billing. I designed, built and deployed it end to end.',
+  url: 'https://cloud.larakube.app',
+  highlights: [
+    'Multi-tenant SaaS on Laravel 13, Inertia.js and React, with teams, role-based access control, single sign-on through Zitadel (OIDC) and a FilamentPHP admin console for staff.',
+    'Provisions servers inside each customer’s own Google Cloud project over OAuth. Every server operation runs as a disposable Kubernetes Job that executes one allow-listed CLI command and reports back with a signed callback.',
+    'Credentials live in OpenBao and never reach pod logs. Guests on shared servers are isolated in per-team Kubernetes namespaces with resource quotas.',
+    'Subscription billing on PayMongo with plans, vouchers, discount codes, referral credits and refunds.',
+    'Real-time install progress over WebSockets with Laravel Reverb, background jobs on Laravel Horizon, served by Laravel Octane.',
+    'An app store with reviews, app requests and voting, plus free trials on shared servers.',
+  ],
+  facts: [
+    { big: '750+', text: 'automated Pest tests across 120+ feature and unit test files' },
+    { big: '~300', text: 'commits from rebuild to public beta' },
+    { big: '1 click', text: 'to install an app on a server the customer owns' },
+  ],
+  stack: [
+    { name: 'Laravel', icon: 'laravel' },
+    { name: 'Inertia', icon: 'inertia' },
+    { name: 'React', icon: 'react' },
+    { name: 'FilamentPHP', icon: 'filament' },
+    { name: 'Laravel Reverb' },
+    { name: 'Laravel Octane' },
+    { name: 'Kubernetes', icon: 'kubernetes' },
+    { name: 'k3s', icon: 'k3s' },
+    { name: 'Google Cloud', icon: 'googlecloud' },
+    { name: 'OpenBao', icon: 'openbao' },
+    { name: 'Zitadel' },
+    { name: 'PayMongo' },
+    { name: 'Pest' },
+  ] as Tech[],
+};
+
 export const skills = {
   title: 'What I work with',
   subtitle: 'Laravel on the backend, and everything it takes to run it in production.',
@@ -240,6 +276,7 @@ export const skills = {
         { name: 'FilamentPHP', icon: 'filament' },
         { name: 'Laravel Horizon' },
         { name: 'Laravel Reverb' },
+        { name: 'Laravel Octane' },
         { name: 'React', icon: 'react' },
         { name: 'Inertia', icon: 'inertia' },
         { name: 'PHPUnit' },
@@ -262,6 +299,20 @@ export const skills = {
         { name: 'Redis', icon: 'redis' },
         { name: 'Meilisearch', icon: 'meilisearch' },
         { name: 'SeaweedFS' },
+        { name: 'Supabase', icon: 'supabase' },
+        { name: 'PocketBase', icon: 'pocketbase' },
+      ] as Tech[],
+    },
+    {
+      name: 'Automation',
+      items: [
+        { name: 'n8n', icon: 'n8n' },
+        { name: 'Make', icon: 'make' },
+        { name: 'Zapier', icon: 'zapier' },
+        { name: 'Airtable', icon: 'airtable' },
+        { name: 'Google Apps Script', icon: 'googleappsscript' },
+        { name: 'GoHighLevel' },
+        { name: 'Webhooks' },
       ] as Tech[],
     },
     {
@@ -275,6 +326,7 @@ export const skills = {
         { name: 'Traefik', icon: 'traefikproxy' },
         { name: 'OpenTofu', icon: 'opentofu' },
         { name: 'OpenBao', icon: 'openbao' },
+        { name: 'Zitadel (SSO)' },
       ] as Tech[],
     },
     {
@@ -287,6 +339,7 @@ export const skills = {
         { name: 'CloudFront' },
         { name: 'Elastic Beanstalk' },
         { name: 'Bref' },
+        { name: 'Google Cloud', icon: 'googlecloud' },
         { name: 'DigitalOcean', icon: 'digitalocean' },
         { name: 'Hetzner', icon: 'hetzner' },
         { name: 'Cloudflare', icon: 'cloudflare' },
@@ -305,9 +358,12 @@ export const experience = {
       date: 'Apr 2026 – now',
       title: 'Founder & Lead Engineer · LuchTech Web Development Services',
       description:
-        'Building LaraKube, an open-source platform that provisions servers with OpenTofu across 4 clouds and deploys Laravel and 14 other frameworks to k3s, with a NativePHP desktop app and a Laravel Zero CLI.',
+        'Designed, built and launched LaraKube Cloud (cloud.larakube.app), a multi-tenant SaaS that provisions hardened k3s servers in customers’ own Google Cloud accounts and installs self-hosted apps in one click, with PayMongo billing, Zitadel SSO and 750+ Pest tests. Also build LaraKube Desktop (NativePHP) and LaraKube CLI (Laravel Zero), open-source tools that provision servers with OpenTofu across 4 clouds and deploy Laravel and 14 other frameworks to Kubernetes.',
       tags: [
+        { name: 'Laravel', icon: 'laravel' },
+        { name: 'Kubernetes', icon: 'kubernetes' },
         { name: 'k3s', icon: 'k3s' },
+        { name: 'Google Cloud', icon: 'googlecloud' },
         { name: 'OpenTofu', icon: 'opentofu' },
         { name: 'OpenBao', icon: 'openbao' },
         { name: 'React', icon: 'react' },

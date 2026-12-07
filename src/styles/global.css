@@ -1772,3 +1772,15 @@ body.lk-video-lightbox-open {
   color: var(--muted);
   font-size: 1.05rem;
 }
+
+/* LaraKube Cloud */
+.lkc .lk-head { align-items: start; }
+.lkc-actions { margin-top: 1.5rem; }
+.lkc-list { margin: 1.25rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; list-style: disc; }
+.lkc-list li { line-height: 1.55; }
+.lkc-list li::marker { color: var(--accent); }
+.lkc-facts { margin-top: 2.5rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lkc-stack { margin-top: 1.5rem; }
+@media (max-width: 720px) {
+  .lkc-facts { grid-template-columns: 1fr; }
+}

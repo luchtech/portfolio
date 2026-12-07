@@ -2,6 +2,10 @@
 
 > Backend engineer with 6+ years building Laravel/PHP backends for teams in the US, Canada, Australia and the Philippines. Based in Cagayan de Oro, Philippines.
 
+## Shipped product: LaraKube Cloud
+
+LaraKube Cloud (https://cloud.larakube.app, live in beta) is a multi-tenant SaaS James designed, built and launched. Teams connect their own Google Cloud account, pick an app from the store, and it provisions a hardened k3s (Kubernetes) server and installs the app in one click. Built with Laravel 13, Inertia.js, React, FilamentPHP, Laravel Reverb, Horizon and Octane. Server operations run as disposable Kubernetes Jobs with signed callbacks; secrets in OpenBao; SSO through Zitadel (OIDC); billing on PayMongo; 750+ Pest tests.
+
 ## Flagship project: LaraKube Desktop
 
 LaraKube Desktop (and LaraKube CLI) is an open-source tool, written in PHP (NativePHP for the desktop app, Laravel Zero for the CLI), that provisions servers with OpenTofu and runs Laravel and other apps on k3s (Kubernetes). It is the open-source equivalent of ServerSideUp's Spin Pro, but targets Kubernetes instead of Docker Swarm, so a project can start on a single VPS and move to managed Kubernetes later without a rewrite.
@@ -13,13 +17,14 @@ LaraKube Desktop (and LaraKube CLI) is an open-source tool, written in PHP (Nati
 
 Backend: Laravel, PHP, Laravel Horizon, Laravel Reverb, FilamentPHP, GraphQL, REST APIs, MCP, OpenAI API.
 Frontend and testing: React, Inertia.js, PHPUnit, Pest (including browser tests with Playwright). Monitoring: Sentry.
-Data: MySQL, PostgreSQL, Redis, Meilisearch, SeaweedFS.
+Data: MySQL, PostgreSQL, Redis, Meilisearch, SeaweedFS, Supabase, PocketBase.
+Automation: n8n, Make, Zapier, Airtable, Google Apps Script, GoHighLevel, webhooks.
 Infrastructure: Linux, Nginx, Docker, Kubernetes, k3s, Traefik, OpenTofu, OpenBao.
 Cloud and CI: AWS Lambda, EC2, RDS, S3, CloudFront, Elastic Beanstalk, Bref, DigitalOcean, Hetzner, Cloudflare, GitHub Actions.
 
 ## Experience
 
-- Founder & Lead Engineer, LuchTech Web Development Services (Apr 2026 – now): building LaraKube.
+- Founder & Lead Engineer, LuchTech Web Development Services (Apr 2026 – now): built and launched LaraKube Cloud; builds LaraKube Desktop and CLI.
 - Systems Integration Engineer, MCM Retail Group, Jacksonville, remote (Feb 2025 – Jun 2026): sole backend engineer; consolidated dozens of automation scripts into one Laravel platform integrating 7 third-party APIs.
 - Backend Developer, MCM Retail Group (Feb 2024 – Feb 2025): moved automations to AWS Lambda, then to Laravel on Lambda with Bref.
 - Freelance Web Developer, Value Direct Inc., Atlanta, remote (Dec 2022 – May 2026).
