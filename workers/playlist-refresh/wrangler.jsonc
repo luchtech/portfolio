@@ -5,7 +5,7 @@
   // the site build.
   "name": "portfolio-playlist-refresh",
   "main": "src/index.js",
-  "compatibility_date": "2026-12-19",
+  "compatibility_date": "2026-12-01",
   "workers_dev": false,
   "triggers": {
     // 03:00 UTC daily
