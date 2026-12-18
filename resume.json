@@ -125,10 +125,10 @@
       "position": "Software Engineer",
       "startDate": "2022-10",
       "endDate": "2023-08",
-      "summary": "Promoted twice, from Junior Web Developer to Software Engineer. Placed as backend engineer on client projects for FIN-PAY (Brisbane) and Paiid (Vancouver). Published 15+ open-source Laravel packages on Packagist (about 10,000 downloads), tested with PHPUnit and Pest. Tracked production errors with Sentry.",
+      "summary": "Promoted twice, from Junior Web Developer to Software Engineer. Placed as backend engineer on client projects for FIN-PAY (Brisbane) and Paiid (Vancouver). Published 15+ open-source Laravel packages on Packagist (over 12,000 downloads), tested with PHPUnit and Pest. Tracked production errors with Sentry.",
       "highlights": [
         "Placed as backend engineer on client projects for FIN-PAY (Brisbane, Australia) and Paiid (Vancouver, Canada), building their Laravel backends.",
-        "Published 15+ open-source Laravel packages on Packagist (about 10,000 downloads), including a domain-driven design (DDD) boilerplate generator, an OAuth2 password-grant client and server for Laravel Passport, and a Very Good Security (VGS) wrapper.",
+        "Published 15+ open-source Laravel packages on Packagist (over 12,000 downloads), including a domain-driven design (DDD) boilerplate generator, an OAuth2 password-grant client and server for Laravel Passport, and a Very Good Security (VGS) wrapper.",
         "Worked in Agile/Scrum teams, running queues on Laravel Horizon, tracking production errors with Sentry, and testing packages with PHPUnit and Pest; these packages were used in the team's early microservices architecture.",
         "Promoted twice in under two years."
       ],
@@ -160,11 +160,11 @@
       "position": "Laravel Developer",
       "startDate": "2020-11",
       "endDate": "2021-09",
-      "summary": "Deployed Laravel apps on AWS (Elastic Beanstalk, EC2, RDS, S3 and CloudFront), integrated PayMaya payments and Mr. Speedy delivery as reusable Laravel SDKs, and built the team's packages (about 20,000 downloads combined).",
+      "summary": "Deployed Laravel apps on AWS (Elastic Beanstalk, EC2, RDS, S3 and CloudFront), integrated PayMaya payments and Mr. Speedy delivery as reusable Laravel SDKs, and built the team's packages (over 20,000 downloads combined).",
       "highlights": [
         "Deployed and ran Laravel applications on AWS: Elastic Beanstalk, EC2, RDS, and S3 with CloudFront for frontend hosting.",
         "Integrated PayMaya payments and Mr. Speedy delivery APIs, packaging each as a reusable Laravel SDK.",
-        "Built and published the team's Laravel packages, including automatic Eloquent search and an Artisan code generator (about 20,000 downloads combined).",
+        "Built and published the team's Laravel packages, including automatic Eloquent search and an Artisan code generator (over 20,000 downloads combined).",
         "Optimized database queries and schemas for production applications.",
         "Promoted from Junior Laravel Developer."
       ],
@@ -301,7 +301,7 @@
     },
     {
       "name": "Laravel packages",
-      "description": "15+ open-source packages, about 10,000 downloads",
+      "description": "15+ open-source packages, over 12,000 downloads",
       "url": "https://packagist.org/packages/luchavez"
     },
     {
