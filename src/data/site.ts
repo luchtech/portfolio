@@ -2,6 +2,8 @@
 // `icon` is a simple-icons slug (see https://simpleicons.org). Leave it out
 // for a text-only chip. `aws` is special-cased as a small text badge.
 
+import resume from '../../resume.json';
+
 export type Tech = { name: string; icon?: string; lucide?: string; href?: string };
 
 export const person = {
@@ -16,6 +18,9 @@ export const person = {
   messengerUrl: 'https://m.me/luchaveztech',
   resumeUrl: '/resume.pdf',
   resumeDocxUrl: '/resume.docx',
+  // Plain, single-column version for job-site upload and autofill.
+  resumeAtsUrl: '/resume-ats.pdf',
+  resumeAtsDocxUrl: '/resume-ats.docx',
   location: 'Cagayan de Oro, Philippines',
 };
 
@@ -32,10 +37,10 @@ export const hero = {
   headline: 'I build the platform your Laravel app',
   headlineAccent: 'runs on.',
   lede:
-    "I'm James, a backend engineer with 6+ years of Laravel and PHP behind me. Most recently I ran a 7-API integration platform solo at MCM Retail Group, then built and launched LaraKube Cloud, a SaaS that installs self-hosted apps on Kubernetes in one click.",
+    "I'm James, a backend engineer with 6+ years of Laravel and PHP behind me. Most recently I ran a 7-API integration platform solo at MCM Retail Group, then built and launched LaraKube Cloud, an app store that installs self-hosted apps on servers in your own cloud account.",
   primary: { label: 'See LaraKube Cloud', href: '#larakube-cloud' },
   secondary: { label: 'github.com/luchtech', href: 'https://github.com/luchtech' },
-  status: 'Open to remote backend and platform roles',
+  status: 'Open to remote backend, platform and AI automation roles',
   // Terminal rows. Wrap a word in **double asterisks** to highlight it.
   // `ok` adds a green check after the line; `gap` adds a blank row before it.
   terminal: [
@@ -68,7 +73,7 @@ export const tools: Tech[] = [
 ];
 
 export const larakube = {
-  title: 'LaraKube Desktop: your apps and your team’s tools, on servers you own',
+  title: 'LaraKube Desktop and CLI: build it on your laptop, run it on a server you own',
   logo: 'larakube.png', // in src/assets/; shown only if the file exists
   spinProUrl: 'https://getspin.pro/',
   problem: 'Docker Swarm gets you to production fast — but it won’t carry you into Kubernetes.',
@@ -230,22 +235,51 @@ export const larakube = {
 
 export const larakubeCloud = {
   label: 'Shipped · live in beta',
-  title: 'LaraKube Cloud: self-hosted apps in one click, from the browser',
+  title: 'LaraKube Cloud: the app store for apps you own',
   lede:
-    'The hosted SaaS version of LaraKube, for teams that never open a terminal. A team connects its own Google Cloud account, picks an app from the store, and LaraKube Cloud provisions a hardened k3s server and installs it, with live progress, team invites and billing. I designed, built and deployed it end to end.',
+    'Teams pick open-source and community apps from one store and install them in one click on a server in their own Google Cloud or DigitalOcean account. Their server, their data, no fee per person. I designed, built and deployed it end to end.',
   url: 'https://cloud.larakube.app',
+  // The three ways into the store. Status words follow the store-first
+  // mockup: keep "Coming soon" on anything that isn't live yet.
+  doors: [
+    {
+      name: 'Teams',
+      status: [{ label: 'Live', live: true }],
+      title: 'Run your tools without per-seat bills',
+      body: 'Install n8n, Vaultwarden, Outline and 30+ more apps on your own server, and add the whole team at no extra cost.',
+    },
+    {
+      name: 'Builders',
+      status: [
+        { label: 'Publish: live', live: true },
+        { label: 'Sell: coming soon', live: false },
+      ],
+      title: 'Put your app in the store',
+      body: 'Connect a GitHub repo and publish. Every version is reviewed and signed before it can install. LaraKube CLI and Desktop are the build tools.',
+    },
+    {
+      name: 'Server owners',
+      status: [
+        { label: 'Share: live', live: true },
+        { label: 'Fees: coming soon', live: false },
+      ],
+      title: 'Share a server with other teams',
+      body: 'Invite teams by link to install store apps on a server you already run. Choosing their apps and charging a fee come next.',
+    },
+  ] as { name: string; status: { label: string; live: boolean }[]; title: string; body: string }[],
+  highlightsTitle: 'How it’s built',
   highlights: [
     'Multi-tenant SaaS on Laravel 13, Inertia.js and React, with teams, role-based access control, single sign-on through Zitadel (OIDC) and a FilamentPHP admin console for staff.',
-    'Provisions servers inside each customer’s own Google Cloud project over OAuth. Every server operation runs as a disposable Kubernetes Job that executes one allow-listed CLI command and reports back with a signed callback.',
+    'Provisions servers inside each customer’s own cloud account over OAuth. Every server operation runs as a disposable Kubernetes Job that executes one allow-listed CLI command and reports back with a signed callback.',
     'Credentials live in OpenBao and never reach pod logs. Guests on shared servers are isolated in per-team Kubernetes namespaces with resource quotas.',
     'Subscription billing on PayMongo with plans, vouchers, discount codes, referral credits and refunds.',
     'Real-time install progress over WebSockets with Laravel Reverb, background jobs on Laravel Horizon, served by Laravel Octane.',
-    'An app store with reviews, app requests and voting, plus free trials on shared servers.',
+    'A store with official and community apps, reviews, app requests and voting.',
   ],
   facts: [
     { big: '750+', text: 'automated Pest tests across 120+ feature and unit test files' },
+    { big: '30+', text: 'apps in the store, installed on servers the customer owns' },
     { big: '~300', text: 'commits from rebuild to public beta' },
-    { big: '1 click', text: 'to install an app on a server the customer owns' },
   ],
   stack: [
     { name: 'Laravel', icon: 'laravel' },
@@ -257,6 +291,7 @@ export const larakubeCloud = {
     { name: 'Kubernetes', icon: 'kubernetes' },
     { name: 'k3s', icon: 'k3s' },
     { name: 'Google Cloud', icon: 'googlecloud' },
+    { name: 'DigitalOcean', icon: 'digitalocean' },
     { name: 'OpenBao', icon: 'openbao' },
     { name: 'Zitadel' },
     { name: 'PayMongo' },
@@ -349,82 +384,73 @@ export const skills = {
   ],
 };
 
+// Experience is rendered from resume.json, the same file the resume PDFs and
+// DOCX files are built from (npm run resume). Each work entry's `summary` is
+// the paragraph shown here; its `highlights` are the resume bullets.
+// Entries without a summary (earlier titles at the same employer) fold into
+// the entry above them, so one row spans the whole stint there.
+
+// simple-icons slugs for the tag names used in resume.json's `x-tags`.
+const tagIcons: Record<string, string> = {
+  Laravel: 'laravel',
+  PHP: 'php',
+  Kubernetes: 'kubernetes',
+  k3s: 'k3s',
+  'Google Cloud': 'googlecloud',
+  OpenTofu: 'opentofu',
+  OpenBao: 'openbao',
+  React: 'react',
+  Inertia: 'inertia',
+  FilamentPHP: 'filament',
+  'Docker Swarm': 'docker',
+  MySQL: 'mysql',
+  Redis: 'redis',
+  Meilisearch: 'meilisearch',
+  Packagist: 'packagist',
+  AWS: 'aws',
+};
+
+type WorkEntry = {
+  name: string;
+  position: string;
+  location?: string;
+  startDate: string;
+  endDate?: string;
+  summary?: string;
+  'x-tags'?: string[];
+};
+
+const monthYear = (d?: string) => {
+  if (!d) return 'now';
+  const [y, m] = d.split('-').map(Number);
+  return new Date(Date.UTC(y, (m ?? 1) - 1)).toLocaleString('en-US', {
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+};
+
+const roles: { start: string; end?: string; entry: WorkEntry }[] = [];
+for (const w of resume.work as WorkEntry[]) {
+  const prev = roles.at(-1);
+  if (!w.summary && prev && prev.entry.name === w.name) {
+    prev.start = w.startDate;
+    continue;
+  }
+  roles.push({ start: w.startDate, end: w.endDate, entry: w });
+}
+
 export const experience = {
   title: 'Experience',
   subtitle:
     '6+ years building Laravel backends for teams in the US, Canada, Australia and the Philippines.',
-  roles: [
-    {
-      date: 'Apr 2026 – now',
-      title: 'Founder & Lead Engineer · LuchTech Web Development Services',
-      description:
-        'Designed, built and launched LaraKube Cloud (cloud.larakube.app), a multi-tenant SaaS that provisions hardened k3s servers in customers’ own Google Cloud accounts and installs self-hosted apps in one click, with PayMongo billing, Zitadel SSO and 750+ Pest tests. Also build LaraKube Desktop (NativePHP) and LaraKube CLI (Laravel Zero), open-source tools that provision servers with OpenTofu across 4 clouds and deploy Laravel and 14 other frameworks to Kubernetes.',
-      tags: [
-        { name: 'Laravel', icon: 'laravel' },
-        { name: 'Kubernetes', icon: 'kubernetes' },
-        { name: 'k3s', icon: 'k3s' },
-        { name: 'Google Cloud', icon: 'googlecloud' },
-        { name: 'OpenTofu', icon: 'opentofu' },
-        { name: 'OpenBao', icon: 'openbao' },
-        { name: 'React', icon: 'react' },
-        { name: 'Inertia', icon: 'inertia' },
-      ] as Tech[],
-    },
-    {
-      date: 'Feb 2025 – Jun 2026',
-      title: 'Systems Integration Engineer · MCM Retail Group, Jacksonville (remote)',
-      description:
-        'Kept on through layoffs as the sole backend engineer, and consolidated about 50 scattered automation scripts into one version-controlled Laravel platform integrating 7 third-party APIs: Jotform webhooks, Airtable, GoHighLevel CRM, Mobiz SMS, Checkbook.io payouts, GunBroker and Shippo. Cut redundant API calls by tracking each listing\'s lifecycle in the database and batching changes-only syncs. Built a FilamentPHP console for distributing payouts across three brands and monitoring every integration for outages, moved the platform from AWS Lambda to EC2 with Docker Swarm, and added real-time features with Laravel Reverb and LLM features with the OpenAI API.',
-      tags: [
-        { name: 'Laravel', icon: 'laravel' },
-        { name: 'FilamentPHP', icon: 'filament' },
-        { name: 'Inertia', icon: 'inertia' },
-        { name: 'React', icon: 'react' },
-        { name: 'Docker Swarm', icon: 'docker' },
-        { name: 'OpenAI API' },
-      ] as Tech[],
-    },
-    {
-      date: 'Feb 2024 – Feb 2025',
-      title: 'Backend Developer · MCM Retail Group, Jacksonville (remote)',
-      description:
-        'Migrated about 50 business automations from Make, Zapier, Airtable, Google Apps Script and GoHighLevel into AWS Lambda, cutting a large share of paid automation-platform costs, then led the move from standalone JavaScript scripts to Laravel on Lambda with Bref for version control and a shared codebase.',
-      tags: [{ name: 'Laravel', icon: 'laravel' }, { name: 'AWS Lambda' }, { name: 'Bref' }] as Tech[],
-    },
-    {
-      date: 'Dec 2022 – May 2026',
-      title: 'Freelance Web Developer · Value Direct Inc., Atlanta (remote)',
-      description:
-        'Built and regularly extended a form-builder platform for client intake in the legal-services industry, launching new intake forms on demand and handling up to 20+ submissions a day, plus the REST APIs connecting it to outside services, until the client retired the service.',
-      tags: [
-        { name: 'Laravel', icon: 'laravel' },
-        { name: 'Inertia', icon: 'inertia' },
-        { name: 'React', icon: 'react' },
-        { name: 'MySQL', icon: 'mysql' },
-        { name: 'Redis', icon: 'redis' },
-        { name: 'Meilisearch', icon: 'meilisearch' },
-        { name: 'Docker Swarm', icon: 'docker' },
-      ] as Tech[],
-    },
-    {
-      date: 'Oct 2021 – Aug 2023',
-      title: 'Software Engineer · Fligno Software Philippines',
-      description:
-        'Promoted twice, from Junior Web Developer to Software Engineer. Placed as backend engineer on client projects for FIN-PAY (Brisbane) and Paiid (Vancouver). Published 15+ open-source Laravel packages on Packagist (about 10,000 downloads), tested with PHPUnit and Pest. Tracked production errors with Sentry.',
-      tags: [
-        { name: 'Laravel', icon: 'laravel' },
-        { name: 'PHP', icon: 'php' },
-        { name: 'Packagist', icon: 'packagist' },
-      ] as Tech[],
-    },
-    {
-      date: 'Nov 2020 – Sep 2021',
-      title: 'Laravel Developer · Fourello, Mandaluyong',
-      description:
-        'Deployed Laravel apps on AWS (Elastic Beanstalk, EC2, RDS, S3 and CloudFront), integrated PayMaya payments and Mr. Speedy delivery as reusable Laravel SDKs, and built the team’s packages (about 20,000 downloads combined).',
-      tags: [{ name: 'Laravel', icon: 'laravel' }, { name: 'AWS', icon: 'aws' }] as Tech[],
-    },
-  ],
+  roles: roles.map(({ start, end, entry }) => ({
+    date: `${monthYear(start)} – ${monthYear(end)}`,
+    title: `${entry.position} · ${entry.name}`,
+    location: entry.location ?? '',
+    description: entry.summary ?? '',
+    tags: (entry['x-tags'] ?? []).map((name) => ({ name, icon: tagIcons[name] })) as Tech[],
+  })),
 };
 
 export const testimonials = {

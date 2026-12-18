@@ -4,7 +4,7 @@
 
 ## Shipped product: LaraKube Cloud
 
-LaraKube Cloud (https://cloud.larakube.app, live in beta) is a multi-tenant SaaS James designed, built and launched. Teams connect their own Google Cloud account, pick an app from the store, and it provisions a hardened k3s (Kubernetes) server and installs the app in one click. Built with Laravel 13, Inertia.js, React, FilamentPHP, Laravel Reverb, Horizon and Octane. Server operations run as disposable Kubernetes Jobs with signed callbacks; secrets in OpenBao; SSO through Zitadel (OIDC); billing on PayMongo; 750+ Pest tests.
+LaraKube Cloud (https://cloud.larakube.app, live in beta) is an app store for self-hosted apps that James designed, built and launched. Teams pick from 30+ apps and the store installs them on servers in their own Google Cloud or DigitalOcean account, with no fee per person. Community publishers can connect a GitHub repo and publish their own apps; every version is reviewed and signed before it can install. Built with Laravel 13, Inertia.js, React, FilamentPHP, Laravel Reverb, Horizon and Octane. Server operations run as disposable Kubernetes Jobs with signed callbacks; secrets in OpenBao; SSO through Zitadel (OIDC); billing on PayMongo; 750+ Pest tests.
 
 ## Flagship project: LaraKube Desktop
 
@@ -18,6 +18,7 @@ LaraKube Desktop (and LaraKube CLI) is an open-source tool, written in PHP (Nati
 Backend: Laravel, PHP, Laravel Horizon, Laravel Reverb, FilamentPHP, GraphQL, REST APIs, MCP, OpenAI API.
 Frontend and testing: React, Inertia.js, PHPUnit, Pest (including browser tests with Playwright). Monitoring: Sentry.
 Data: MySQL, PostgreSQL, Redis, Meilisearch, SeaweedFS, Supabase, PocketBase.
+Currently learning: Laravel Rust (in progress; first release installs from LaraKube Cloud's staging app store) and Laravel Go.
 Automation: n8n, Make, Zapier, Airtable, Google Apps Script, GoHighLevel, webhooks.
 Infrastructure: Linux, Nginx, Docker, Kubernetes, k3s, Traefik, OpenTofu, OpenBao.
 Cloud and CI: AWS Lambda, EC2, RDS, S3, CloudFront, Elastic Beanstalk, Bref, DigitalOcean, Hetzner, Cloudflare, GitHub Actions.
@@ -38,4 +39,10 @@ Cloud and CI: AWS Lambda, EC2, RDS, S3, CloudFront, Elastic Beanstalk, Bref, Dig
 - LinkedIn: https://www.linkedin.com/in/luchaveztech/
 - Upwork: https://www.upwork.com/freelancers/~0107c3f12c828682e7
 
-Open to remote backend and platform engineering roles.
+Open to remote backend, platform and AI automation roles.
+
+## Resume
+
+- Resume (PDF): https://james.luchtech.dev/resume.pdf
+- Plain resume for job-site autofill (PDF): https://james.luchtech.dev/resume-ats.pdf
+- Source of truth (JSON Resume): https://github.com/luchtech/portfolio/blob/main/resume.json

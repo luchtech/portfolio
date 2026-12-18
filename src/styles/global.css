@@ -1473,6 +1473,11 @@ body.lk-video-lightbox-open {
   color: var(--muted);
   padding-top: 2px;
 }
+.role-place {
+  display: block;
+  margin-top: 4px;
+  font-size: 12.5px;
+}
 .role h3 {
   font-size: 1.2rem;
   font-weight: 700;
@@ -1784,3 +1789,43 @@ body.lk-video-lightbox-open {
 @media (max-width: 720px) {
   .lkc-facts { grid-template-columns: 1fr; }
 }
+
+/* LaraKube Cloud: the store's three doors */
+.lkc .lk-why h3 { margin-top: 1.75rem; }
+.lkc-doors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 2.5rem;
+}
+.lkc-door {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+.lkc-door h3 { font-size: 1.15rem; font-weight: 700; }
+.lkc-door p:not(.label) { color: var(--muted); }
+.lkc-door__status { display: flex; flex-wrap: wrap; gap: 6px; }
+.lkc-badge {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--live);
+  color: var(--live);
+}
+.lkc-badge--soon { border-color: var(--rule); color: var(--muted); }
+@media (max-width: 900px) {
+  .lkc-doors { grid-template-columns: 1fr; }
+}
+
+.contact-ats {
+  margin-top: 20px;
+  color: var(--on-ink-muted);
+  max-width: 60ch;
+}
+.contact-ats a { color: var(--on-ink); text-decoration: underline; text-underline-offset: 3px; }
