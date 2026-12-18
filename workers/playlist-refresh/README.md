@@ -1,11 +1,11 @@
 # playlist-refresh
 
-Cloudflare Worker that rebuilds the portfolio's Pages project nightly (03:00 UTC)
+Cloudflare Worker that rebuilds the `portfolio` Worker nightly (03:00 UTC)
 so new videos in the YouTube playlist show up without a push.
 
 One-time setup:
 
-1. Pages project → Settings → Builds → Deploy hooks → add one for `main`, copy the URL.
+1. `portfolio` Worker → Settings → Build → Deploy Hooks → add one for `main`, copy the URL.
 2. From this folder:
 
    ```bash

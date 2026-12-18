@@ -1,8 +1,8 @@
 {
-  // Nightly rebuild of the portfolio's Cloudflare Pages project, so the
+  // Nightly rebuild of the `portfolio` Worker (Workers Builds), so the
   // build-time YouTube playlist fetch (src/lib/youtube.ts) picks up new videos.
   // Deployed by hand with `npx wrangler deploy` from this folder; not part of
-  // the Pages build.
+  // the site build.
   "name": "portfolio-playlist-refresh",
   "main": "src/index.js",
   "compatibility_date": "2026-12-19",

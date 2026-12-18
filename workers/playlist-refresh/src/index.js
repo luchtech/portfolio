@@ -1,4 +1,4 @@
-// POSTs to the Pages deploy hook on the cron in wrangler.jsonc.
+// POSTs to the portfolio Worker's build deploy hook on the cron in wrangler.jsonc.
 // DEPLOY_HOOK_URL is a secret (anyone holding it can trigger builds).
 export default {
   async scheduled(event, env, ctx) {
