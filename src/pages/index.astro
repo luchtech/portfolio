@@ -91,7 +91,7 @@ const whatsappQr = await QRCode.toString(person.whatsappUrl, {
 });
 
 const description =
-  'James Carlo Luchavez, backend engineer: 6+ years of Laravel and PHP, and the builder of LaraKube Desktop, an open-source tool that runs Laravel apps on k3s.';
+  'James Carlo Luchavez, backend engineer: 6+ years of Laravel and PHP, and the builder of LaraKube Cloud, an app store that installs self-hosted apps on servers you own.';
 const canonicalUrl = new URL('/', Astro.site);
 const ogImageUrl = new URL('/og-image.png', Astro.site);
 const knowsAbout = skills.groups.flatMap((g) => g.items.map((i) => i.name));
@@ -314,6 +314,20 @@ const jsonLd = {
               </ul>
             </div>
           </div>
+          <ul class="lkc-doors" aria-label="Three ways into the store">
+            {larakubeCloud.doors.map((d) => (
+              <li class="lkc-door">
+                <p class="label">{d.name}</p>
+                <ul class="lkc-door__status">
+                  {d.status.map((st) => (
+                    <li class:list={['lkc-badge', { 'lkc-badge--soon': !st.live }]}>{st.label}</li>
+                  ))}
+                </ul>
+                <h3>{d.title}</h3>
+                <p>{d.body}</p>
+              </li>
+            ))}
+          </ul>
           <ul class="facts lkc-facts">
             {larakubeCloud.facts.map((f) => (
               <li class="fact">
@@ -333,7 +347,7 @@ const jsonLd = {
           <div class="lk-head">
             <div>
               {logoImage && <Image class="lk-logo" src={logoImage} alt="LaraKube Desktop" width={80} height={80} format="webp" />}
-              <p class="label">Featured project</p>
+              <p class="label">For builders</p>
               <h2 class="h2" id="lk-title">{larakube.title}</h2>
             </div>
             <div class="lk-why">
@@ -634,7 +648,10 @@ const jsonLd = {
           <ol class="timeline">
             {experience.roles.map((r) => (
               <li class="role">
-                <p class="role-dates">{r.date}</p>
+                <p class="role-dates">
+                  {r.date}
+                  {r.location && <span class="role-place">{r.location}</span>}
+                </p>
                 <div>
                   <h3>{r.title}</h3>
                   <p class="role-desc">{r.description}</p>
@@ -684,6 +701,10 @@ const jsonLd = {
           </div>
         </div>
 
+        <p class="contact-ats">
+          Applying through a job site? The plain resume (<a href={person.resumeAtsUrl} target="_blank" rel="noopener">PDF</a> or <a href={person.resumeAtsDocxUrl} download>DOCX</a>) fills in application forms more reliably.
+        </p>
+
         <p class="contact-also">Or message me directly:</p>
         <div class="contact-actions contact-actions--chat">
           <div class="btn-split">
@@ -721,7 +742,7 @@ const jsonLd = {
       <div class="wrap footer-row">
         <span>{footer.copyright}</span>
         <span class="built-with">
-          Built with <Icon slug="astro" size={16} decorative /> Astro, hosted on <Icon slug="k3s" size={16} tone="mono" decorative /> k3s ·{' '}
+          Built with <Icon slug="astro" size={16} decorative /> Astro, hosted on <Icon slug="cloudflare" size={16} decorative /> Cloudflare ·{' '}
           <a class="footer-link" href={footer.sourceUrl} target="_blank" rel="noopener">View source</a>
         </span>
       </div>

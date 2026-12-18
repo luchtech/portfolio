@@ -1,0 +1,316 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "James Carlo Luchavez",
+    "label": "Senior Laravel / PHP Backend Engineer — Integrations, Automation & Kubernetes",
+    "email": "james@luchtech.dev",
+    "phone": "+63 906 188 6959",
+    "url": "https://james.luchtech.dev",
+    "summary": "Backend engineer with 6 years of production Laravel and PHP experience, building and running platforms for US, Australian, and Canadian companies from the Philippines. Designed, built, and launched LaraKube Cloud, an app store that installs self-hosted apps in one click on Kubernetes servers in customers' own cloud accounts. At MCM Retail Group, became the sole backend engineer and consolidated about 50 automation scripts into one Laravel platform integrating 7 third-party APIs, cutting a large share of paid automation-platform costs. Strong in SaaS architecture, API integrations, workflow automation (n8n, Make, Zapier), LLM features with the OpenAI API, AWS, and Kubernetes, with React and Inertia.js on the front end. Used to working directly with business owners to automate their manual processes.",
+    "location": {
+      "city": "Cagayan de Oro City",
+      "countryCode": "PH",
+      "region": "Northern Mindanao"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "luchaveztech",
+        "url": "https://www.linkedin.com/in/luchaveztech/"
+      },
+      {
+        "network": "GitHub",
+        "username": "luchavez-technologies",
+        "url": "https://github.com/luchavez-technologies"
+      }
+    ],
+    "x-availability": "Open to remote work"
+  },
+  "work": [
+    {
+      "name": "LuchTech Web Development Services",
+      "location": "Cagayan de Oro City, Philippines",
+      "position": "Founder & Lead Engineer",
+      "url": "https://james.luchtech.dev",
+      "startDate": "2026-04",
+      "summary": "Designed, built and launched LaraKube Cloud (cloud.larakube.app), an app store where teams install self-hosted apps in one click on hardened k3s servers in their own cloud accounts, with PayMongo billing, Zitadel SSO and 750+ Pest tests. Also build LaraKube Desktop (NativePHP) and LaraKube CLI (Laravel Zero), open-source tools that provision servers with OpenTofu across 4 clouds and deploy Laravel and 14 other frameworks to Kubernetes.",
+      "highlights": [
+        "Designed, built, and launched LaraKube Cloud (cloud.larakube.app), an app store for self-hosted apps on Laravel 13, Inertia.js/React, and FilamentPHP: teams install 30+ apps in one click onto hardened Kubernetes (k3s) servers that it provisions in their own Google Cloud or DigitalOcean accounts.",
+        "Ran every server operation as a disposable Kubernetes Job that executes one allow-listed CLI command and reports back through signed callbacks; isolated guest workloads in per-team namespaces with resource quotas and kept credentials in OpenBao.",
+        "Implemented team accounts with role-based access control (RBAC), single sign-on through Zitadel (OIDC), and subscription billing on PayMongo with vouchers, discount codes, referrals, and refunds.",
+        "Streamed real-time install progress over WebSockets with Laravel Reverb, ran background jobs on Laravel Horizon, served the app with Laravel Octane, and covered it with 750+ automated Pest tests.",
+        "Extending the store to community publishers, who connect a GitHub repo and publish their own apps, with every version reviewed and signed before it can install.",
+        "Also build LaraKube Desktop (NativePHP) and LaraKube CLI (Laravel Zero), open-source tools that provision servers with OpenTofu across 4 cloud providers (AWS, Google Cloud, DigitalOcean, Hetzner), deploy 15 frameworks to Kubernetes, and install 30 self-hosted apps such as n8n and PocketBase with SSO and HTTPS.",
+        "LaraKube writes standard Kubernetes YAML into each project, so apps never depend on the tool to deploy."
+      ],
+      "x-tags": [
+        "Laravel",
+        "Kubernetes",
+        "k3s",
+        "Google Cloud",
+        "OpenTofu",
+        "OpenBao",
+        "React",
+        "Inertia"
+      ]
+    },
+    {
+      "name": "MCM Retail Group, Inc.",
+      "location": "Jacksonville, FL (Remote)",
+      "position": "Systems Integration Engineer",
+      "startDate": "2025-02",
+      "endDate": "2026-06",
+      "summary": "Kept on through layoffs as the sole backend engineer, and consolidated about 50 scattered automation scripts into one version-controlled Laravel platform integrating 7 third-party APIs: Jotform webhooks, Airtable, GoHighLevel CRM, Mobiz SMS, Checkbook.io payouts, GunBroker and Shippo. Cut redundant API calls by tracking each listing's lifecycle in the database and batching changes-only syncs. Built a FilamentPHP console for distributing payouts across three brands and monitoring every integration for outages, moved the platform from AWS Lambda to EC2 with Docker Swarm, and added real-time features with Laravel Reverb and LLM features with the OpenAI API.",
+      "highlights": [
+        "Kept on through team layoffs thanks to my automation cost and performance work, then, as the sole backend engineer, consolidated about 50 scattered automation scripts into one version-controlled Laravel application with an Inertia/React front end and Horizon-managed queues.",
+        "Built an intake-to-payout pipeline across 7 third-party APIs, handling hundreds of intake submissions: Jotform webhooks into Laravel, records synced to Airtable and the GoHighLevel CRM, customer SMS through Mobiz, payouts through Checkbook.io, sold-listing polling on GunBroker, and shipping labels through Shippo.",
+        "Eliminated redundant API calls by tracking each listing's lifecycle in the database and switching Airtable and GunBroker updates to batched, changes-only syncs.",
+        "Moved the platform from AWS Lambda to a dedicated EC2 server running Docker Swarm, deployed with Spin Pro, once it outgrew the serverless setup.",
+        "Built a FilamentPHP admin panel that became the main operations console: distributing payout funds from a central Checkbook.io account to the wallets of three e-commerce brands, and monitoring every API integration so third-party outages were caught immediately.",
+        "Added real-time features with Laravel Reverb (WebSockets) and LLM-powered features with the OpenAI API."
+      ],
+      "x-tags": [
+        "Laravel",
+        "FilamentPHP",
+        "Inertia",
+        "React",
+        "Docker Swarm",
+        "OpenAI API"
+      ]
+    },
+    {
+      "name": "MCM Retail Group, Inc.",
+      "location": "Jacksonville, FL (Remote)",
+      "position": "Backend Developer",
+      "startDate": "2024-02",
+      "endDate": "2025-02",
+      "summary": "Migrated about 50 business automations from Make, Zapier, Airtable, Google Apps Script and GoHighLevel into AWS Lambda, cutting a large share of paid automation-platform costs, then led the move from standalone JavaScript scripts to Laravel on Lambda with Bref for version control and a shared codebase. Promoted to Systems Integration Engineer.",
+      "highlights": [
+        "Migrated about 50 business automations from Make, Zapier, Airtable, Google Apps Script, and GoHighLevel workflows into AWS Lambda functions, cutting a large share of paid automation-platform costs.",
+        "Proposed and led the move from standalone JavaScript Lambda scripts to Laravel on AWS Lambda with Bref, bringing version control and a shared codebase.",
+        "Promoted to Systems Integration Engineer."
+      ],
+      "x-tags": [
+        "Laravel",
+        "AWS Lambda",
+        "Bref"
+      ]
+    },
+    {
+      "name": "Value Direct Inc.",
+      "location": "Atlanta, GA (Remote)",
+      "position": "Freelance Web Developer",
+      "startDate": "2022-12",
+      "endDate": "2026-05",
+      "summary": "Built and regularly extended a form-builder platform for client intake in the legal-services industry, launching new intake forms on demand and handling up to 20+ submissions a day, plus the REST APIs connecting it to outside services, until the client retired the service.",
+      "highlights": [
+        "Built and regularly extended a form-builder platform for client intake in the legal-services industry, launching new intake forms on demand as partner agencies and cases changed, with up to 20+ submissions a day.",
+        "Designed, built, and deployed Laravel and Inertia/React applications on MySQL, Redis (queues on Laravel Horizon), Meilisearch, and Docker Swarm.",
+        "Built and optimized REST APIs for secure data exchange and integration with external services.",
+        "Supported the platform until the client retired the service in May 2026."
+      ],
+      "x-tags": [
+        "Laravel",
+        "Inertia",
+        "React",
+        "MySQL",
+        "Redis",
+        "Meilisearch",
+        "Docker Swarm"
+      ]
+    },
+    {
+      "name": "Fligno Software Philippines Inc.",
+      "location": "Cagayan de Oro City, Philippines",
+      "position": "Software Engineer",
+      "startDate": "2022-10",
+      "endDate": "2023-08",
+      "summary": "Promoted twice, from Junior Web Developer to Software Engineer. Placed as backend engineer on client projects for FIN-PAY (Brisbane) and Paiid (Vancouver). Published 15+ open-source Laravel packages on Packagist (about 10,000 downloads), tested with PHPUnit and Pest. Tracked production errors with Sentry.",
+      "highlights": [
+        "Placed as backend engineer on client projects for FIN-PAY (Brisbane, Australia) and Paiid (Vancouver, Canada), building their Laravel backends.",
+        "Published 15+ open-source Laravel packages on Packagist (about 10,000 downloads), including a domain-driven design (DDD) boilerplate generator, an OAuth2 password-grant client and server for Laravel Passport, and a Very Good Security (VGS) wrapper.",
+        "Worked in Agile/Scrum teams, running queues on Laravel Horizon, tracking production errors with Sentry, and testing packages with PHPUnit and Pest; these packages were used in the team's early microservices architecture.",
+        "Promoted twice in under two years."
+      ],
+      "x-tags": [
+        "Laravel",
+        "PHP",
+        "Packagist"
+      ]
+    },
+    {
+      "name": "Fligno Software Philippines Inc.",
+      "location": "Cagayan de Oro City, Philippines",
+      "position": "Associate Software Engineer",
+      "startDate": "2022-04",
+      "endDate": "2022-10",
+      "highlights": []
+    },
+    {
+      "name": "Fligno Software Philippines Inc.",
+      "location": "Cagayan de Oro City, Philippines",
+      "position": "Junior Web Developer",
+      "startDate": "2021-10",
+      "endDate": "2022-04",
+      "highlights": []
+    },
+    {
+      "name": "Fourello",
+      "location": "Mandaluyong City, Philippines",
+      "position": "Laravel Developer",
+      "startDate": "2020-11",
+      "endDate": "2021-09",
+      "summary": "Deployed Laravel apps on AWS (Elastic Beanstalk, EC2, RDS, S3 and CloudFront), integrated PayMaya payments and Mr. Speedy delivery as reusable Laravel SDKs, and built the team's packages (about 20,000 downloads combined).",
+      "highlights": [
+        "Deployed and ran Laravel applications on AWS: Elastic Beanstalk, EC2, RDS, and S3 with CloudFront for frontend hosting.",
+        "Integrated PayMaya payments and Mr. Speedy delivery APIs, packaging each as a reusable Laravel SDK.",
+        "Built and published the team's Laravel packages, including automatic Eloquent search and an Artisan code generator (about 20,000 downloads combined).",
+        "Optimized database queries and schemas for production applications.",
+        "Promoted from Junior Laravel Developer."
+      ],
+      "x-tags": [
+        "Laravel",
+        "AWS"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Mindanao",
+      "location": "Davao City, Philippines",
+      "area": "Information Technology",
+      "studyType": "Coursework toward BS Information Technology (3 years completed)",
+      "startDate": "2018",
+      "endDate": "2022"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages & frameworks",
+      "keywords": [
+        "PHP",
+        "Laravel (including package development)",
+        "Laravel Horizon",
+        "Laravel Reverb (WebSockets)",
+        "Laravel Octane",
+        "Laravel Zero",
+        "FilamentPHP",
+        "NativePHP",
+        "JavaScript",
+        "React",
+        "Inertia.js"
+      ]
+    },
+    {
+      "name": "Testing & monitoring",
+      "keywords": [
+        "PHPUnit",
+        "Pest (including browser tests with Playwright)",
+        "Sentry (error monitoring and alerting)"
+      ]
+    },
+    {
+      "name": "APIs & architecture",
+      "keywords": [
+        "REST API design",
+        "GraphQL",
+        "third-party API integration",
+        "webhooks",
+        "multi-tenant SaaS",
+        "microservices",
+        "domain-driven design (DDD)",
+        "authentication and SSO (OAuth2, OpenID Connect, Zitadel)",
+        "payment gateways (PayMongo, Checkbook.io)"
+      ]
+    },
+    {
+      "name": "Automation & AI",
+      "keywords": [
+        "workflow automation (n8n, Make, Zapier, Airtable, GoHighLevel, Google Apps Script)",
+        "OpenAI API (LLM features)",
+        "MCP",
+        "AI-assisted development (Claude, Antigravity)"
+      ]
+    },
+    {
+      "name": "Databases & backend services",
+      "keywords": [
+        "MySQL",
+        "PostgreSQL",
+        "Redis",
+        "Meilisearch",
+        "SeaweedFS",
+        "Supabase and PocketBase (backend-as-a-service: database, auth, and APIs)"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "keywords": [
+        "AWS (Lambda, EC2, RDS, S3, CloudFront, Elastic Beanstalk)",
+        "Serverless (Bref)",
+        "Google Cloud",
+        "DigitalOcean",
+        "Hetzner",
+        "Cloudflare"
+      ]
+    },
+    {
+      "name": "Infrastructure & DevOps",
+      "keywords": [
+        "Linux",
+        "Nginx",
+        "Kubernetes (k3s, Jobs, namespaces, RBAC)",
+        "Docker",
+        "Docker Swarm",
+        "Traefik",
+        "OpenTofu (Infrastructure as Code)",
+        "OpenBao (secrets management)",
+        "self-hosting n8n and PocketBase on Kubernetes",
+        "CI/CD with GitHub Actions",
+        "Git"
+      ]
+    },
+    {
+      "name": "Ways of working",
+      "keywords": [
+        "Agile/Scrum",
+        "remote teams in US, Canadian and Australian time zones"
+      ]
+    },
+    {
+      "name": "Currently learning",
+      "keywords": [
+        "Laravel Rust",
+        "Laravel Go"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "LaraKube Cloud",
+      "description": "app store for self-hosted apps (SaaS, live in beta)",
+      "url": "https://cloud.larakube.app"
+    },
+    {
+      "name": "LaraKube",
+      "description": "open source CLI and desktop app",
+      "url": "https://github.com/luchavez-technologies/larakube-desktop",
+      "x-links": [
+        "https://docs.larakube.app"
+      ]
+    },
+    {
+      "name": "Laravel packages",
+      "description": "15+ open-source packages, about 10,000 downloads",
+      "url": "https://packagist.org/packages/luchavez"
+    },
+    {
+      "name": "Laravel Rust",
+      "description": "in progress; first release installs from LaraKube Cloud’s staging app store"
+    }
+  ],
+  "meta": {
+    "version": "v1.0.0",
+    "lastModified": "2026-12-18"
+  }
+}
