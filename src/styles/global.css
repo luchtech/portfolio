@@ -1791,7 +1791,6 @@ body.lk-video-lightbox-open {
 }
 
 /* LaraKube Cloud: the store's three doors */
-.lkc .lk-why h3 { margin-top: 1.75rem; }
 .lkc-doors {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

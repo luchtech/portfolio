@@ -237,7 +237,7 @@ export const larakubeCloud = {
   label: 'Shipped · live in beta',
   title: 'LaraKube Cloud: the app store for apps you own',
   lede:
-    'Teams pick open-source and community apps from one store and install them in one click on a server in their own Google Cloud or DigitalOcean account. Their server, their data, no fee per person. I designed, built and deployed it end to end.',
+    'Teams install open-source apps in one click on a server in their own Google Cloud or DigitalOcean account. I designed, built and deployed it end to end.',
   url: 'https://cloud.larakube.app',
   // The three ways into the store. Status words follow the store-first
   // mockup: keep "Coming soon" on anything that isn't live yet.
@@ -246,7 +246,7 @@ export const larakubeCloud = {
       name: 'Teams',
       status: [{ label: 'Live', live: true }],
       title: 'Run your tools without per-seat bills',
-      body: 'Install n8n, Vaultwarden, Outline and 30+ more apps on your own server, and add the whole team at no extra cost.',
+      body: 'n8n, Vaultwarden, Outline and 30+ more apps, with the whole team at no extra cost.',
     },
     {
       name: 'Builders',
@@ -255,7 +255,7 @@ export const larakubeCloud = {
         { label: 'Sell: coming soon', live: false },
       ],
       title: 'Put your app in the store',
-      body: 'Connect a GitHub repo and publish. Every version is reviewed and signed before it can install. LaraKube CLI and Desktop are the build tools.',
+      body: 'Publish from a GitHub repo. Every version is reviewed and signed before it installs.',
     },
     {
       name: 'Server owners',
@@ -264,17 +264,14 @@ export const larakubeCloud = {
         { label: 'Fees: coming soon', live: false },
       ],
       title: 'Share a server with other teams',
-      body: 'Invite teams by link to install store apps on a server you already run. Choosing their apps and charging a fee come next.',
+      body: 'Let other teams install store apps on a server you already run.',
     },
   ] as { name: string; status: { label: string; live: boolean }[]; title: string; body: string }[],
-  highlightsTitle: 'How it’s built',
   highlights: [
-    'Multi-tenant SaaS on Laravel 13, Inertia.js and React, with teams, role-based access control, single sign-on through Zitadel (OIDC) and a FilamentPHP admin console for staff.',
-    'Provisions servers inside each customer’s own cloud account over OAuth. Every server operation runs as a disposable Kubernetes Job that executes one allow-listed CLI command and reports back with a signed callback.',
-    'Credentials live in OpenBao and never reach pod logs. Guests on shared servers are isolated in per-team Kubernetes namespaces with resource quotas.',
-    'Subscription billing on PayMongo with plans, vouchers, discount codes, referral credits and refunds.',
-    'Real-time install progress over WebSockets with Laravel Reverb, background jobs on Laravel Horizon, served by Laravel Octane.',
-    'A store with official and community apps, reviews, app requests and voting.',
+    'Multi-tenant Laravel 13 SaaS with teams, role-based access and single sign-on through Zitadel.',
+    'Provisions servers in each customer’s own cloud account. Every server operation runs as a disposable Kubernetes Job with a signed callback, and secrets stay in OpenBao.',
+    'Subscription billing on PayMongo with plans, vouchers and refunds.',
+    'Live install progress over WebSockets with Laravel Reverb, queues on Horizon, served by Octane.',
   ],
   facts: [
     { big: '750+', text: 'automated Pest tests across 120+ feature and unit test files' },
