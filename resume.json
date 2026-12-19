@@ -306,11 +306,11 @@
     },
     {
       "name": "Laravel Rust",
-      "description": "in progress; first release installs from LaraKube Cloud’s staging app store"
+      "description": "app on Laravel’s Rust framework, deployed through LaraKube Cloud to a Kubernetes (k3s) server with PostgreSQL and Redis; starter app live, features in progress"
     }
   ],
   "meta": {
     "version": "v1.0.0",
-    "lastModified": "2026-12-18"
+    "lastModified": "2026-12-19"
   }
 }
