@@ -25,5 +25,11 @@
     "embla-carousel-autoplay": "^8.6.0",
     "qrcode": "^1.5.4",
     "simple-icons": "^16.36.0"
+  },
+  "overrides": {
+    "svgo": {
+      "css-what": "^8.1.0",
+      "css-select": "^7.0.0"
+    }
   }
 }
