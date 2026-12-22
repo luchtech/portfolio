@@ -311,6 +311,7 @@ export const skills = {
         { name: 'Laravel Octane' },
         { name: 'React', icon: 'react' },
         { name: 'Inertia', icon: 'inertia' },
+        { name: 'TypeScript', icon: 'typescript' },
         { name: 'PHPUnit' },
         { name: 'Pest' },
         { name: 'Playwright' },
@@ -365,6 +366,7 @@ export const skills = {
       name: 'Cloud and CI',
       items: [
         { name: 'AWS Lambda' },
+        { name: 'AWS SQS' },
         { name: 'AWS EC2' },
         { name: 'AWS RDS' },
         { name: 'AWS S3' },
@@ -405,6 +407,7 @@ const tagIcons: Record<string, string> = {
   Meilisearch: 'meilisearch',
   Packagist: 'packagist',
   AWS: 'aws',
+  TypeScript: 'typescript',
 };
 
 type WorkEntry = {
