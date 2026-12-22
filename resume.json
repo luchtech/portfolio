@@ -84,15 +84,17 @@
       "position": "Backend Developer",
       "startDate": "2024-02",
       "endDate": "2025-02",
-      "summary": "Migrated about 50 business automations from Make, Zapier, Airtable, Google Apps Script and GoHighLevel into AWS Lambda, cutting a large share of paid automation-platform costs, then led the move from standalone JavaScript scripts to Laravel on Lambda with Bref for version control and a shared codebase. Promoted to Systems Integration Engineer.",
+      "summary": "Migrated about 50 business automations from Make, Zapier, Airtable, Google Apps Script and GoHighLevel into Node.js functions on AWS Lambda, written partly in TypeScript and connected through AWS SQS queues for asynchronous processing, cutting a large share of paid automation-platform costs. Then led the move from standalone Node.js scripts to Laravel on Lambda with Bref for version control and a shared codebase. Promoted to Systems Integration Engineer.",
       "highlights": [
-        "Migrated about 50 business automations from Make, Zapier, Airtable, Google Apps Script, and GoHighLevel workflows into AWS Lambda functions, cutting a large share of paid automation-platform costs.",
-        "Proposed and led the move from standalone JavaScript Lambda scripts to Laravel on AWS Lambda with Bref, bringing version control and a shared codebase.",
+        "Migrated about 50 business automations from Make, Zapier, Airtable, Google Apps Script, and GoHighLevel workflows into Node.js functions on AWS Lambda, written partly in TypeScript and connected through AWS SQS queues for asynchronous processing, cutting a large share of paid automation-platform costs.",
+        "Proposed and led the move from standalone Node.js Lambda scripts to Laravel on AWS Lambda with Bref, bringing version control and a shared codebase.",
         "Promoted to Systems Integration Engineer."
       ],
       "x-tags": [
         "Laravel",
         "AWS Lambda",
+        "AWS SQS",
+        "TypeScript",
         "Bref"
       ]
     },
@@ -197,6 +199,7 @@
         "FilamentPHP",
         "NativePHP",
         "JavaScript",
+        "TypeScript",
         "React",
         "Inertia.js"
       ]
@@ -246,7 +249,7 @@
     {
       "name": "Cloud",
       "keywords": [
-        "AWS (Lambda, EC2, RDS, S3, CloudFront, Elastic Beanstalk)",
+        "AWS (Lambda, SQS, EC2, RDS, S3, CloudFront, Elastic Beanstalk)",
         "Serverless (Bref)",
         "Google Cloud",
         "DigitalOcean",
