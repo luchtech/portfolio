@@ -60,14 +60,15 @@
       "position": "Systems Integration Engineer",
       "startDate": "2025-02",
       "endDate": "2026-06",
-      "summary": "Kept on through layoffs as the sole backend engineer, and consolidated about 50 scattered automation scripts into one version-controlled Laravel platform integrating 7 third-party APIs: Jotform webhooks, Airtable, GoHighLevel CRM, Mobiz SMS, Checkbook.io payouts, GunBroker and Shippo. Cut redundant API calls by tracking each listing's lifecycle in the database and batching changes-only syncs. Built a FilamentPHP console for distributing payouts across three brands and monitoring every integration for outages, moved the platform from AWS Lambda to EC2 with Docker Swarm, and added real-time features with Laravel Reverb and LLM features with the OpenAI API.",
+      "summary": "Kept on through layoffs as the sole backend engineer, and consolidated about 50 scattered automation scripts into one version-controlled Laravel platform integrating 7 third-party APIs: Jotform webhooks, Airtable, GoHighLevel CRM, Mobiz SMS, Checkbook.io payouts, GunBroker and Shippo. Cut redundant API calls by tracking each listing's lifecycle in the database and batching changes-only syncs. Built a FilamentPHP console for distributing payouts across three brands and monitoring every integration for outages, moved the platform from AWS Lambda to EC2 with Docker Swarm, and added real-time features with Laravel Reverb and LLM features with the OpenAI API. Also helped a developer get hired onto the team and coached him on wiring data into React components.",
       "highlights": [
         "Kept on through team layoffs thanks to my automation cost and performance work, then, as the sole backend engineer, consolidated about 50 scattered automation scripts into one version-controlled Laravel application with an Inertia/React front end and Horizon-managed queues.",
         "Built an intake-to-payout pipeline across 7 third-party APIs, handling hundreds of intake submissions: Jotform webhooks into Laravel, records synced to Airtable and the GoHighLevel CRM, customer SMS through Mobiz, payouts through Checkbook.io, sold-listing polling on GunBroker, and shipping labels through Shippo.",
         "Eliminated redundant API calls by tracking each listing's lifecycle in the database and switching Airtable and GunBroker updates to batched, changes-only syncs.",
         "Moved the platform from AWS Lambda to a dedicated EC2 server running Docker Swarm, deployed with Spin Pro, once it outgrew the serverless setup.",
         "Built a FilamentPHP admin panel that became the main operations console: distributing payout funds from a central Checkbook.io account to the wallets of three e-commerce brands, and monitoring every API integration so third-party outages were caught immediately.",
-        "Added real-time features with Laravel Reverb (WebSockets) and LLM-powered features with the OpenAI API."
+        "Added real-time features with Laravel Reverb (WebSockets) and LLM-powered features with the OpenAI API.",
+        "Helped a developer get hired onto the team and coached him on wiring backend data into React components."
       ],
       "x-tags": [
         "Laravel",
@@ -127,12 +128,12 @@
       "position": "Software Engineer",
       "startDate": "2022-10",
       "endDate": "2023-08",
-      "summary": "Promoted twice, from Junior Web Developer to Software Engineer. Placed as backend engineer on client projects for FIN-PAY (Brisbane) and Paiid (Vancouver). Published 15+ open-source Laravel packages on Packagist (over 12,000 downloads), tested with PHPUnit and Pest. Tracked production errors with Sentry.",
+      "summary": "Promoted twice, from Junior Web Developer to Software Engineer. Placed as backend engineer on client projects for FIN-PAY (Brisbane) and Paiid (Vancouver). Published 15+ open-source Laravel packages on Packagist (over 12,000 downloads), tested with PHPUnit and Pest. Tracked production errors with Sentry. Mentored interns on the team's projects.",
       "highlights": [
         "Placed as backend engineer on client projects for FIN-PAY (Brisbane, Australia) and Paiid (Vancouver, Canada), building their Laravel backends.",
         "Published 15+ open-source Laravel packages on Packagist (over 12,000 downloads), including a domain-driven design (DDD) boilerplate generator, an OAuth2 password-grant client and server for Laravel Passport, and a Very Good Security (VGS) wrapper.",
         "Worked in Agile/Scrum teams, running queues on Laravel Horizon, tracking production errors with Sentry, and testing packages with PHPUnit and Pest; these packages were used in the team's early microservices architecture.",
-        "Promoted twice in under two years."
+        "Promoted twice in under two years, and mentored interns who learned backend development from me."
       ],
       "x-tags": [
         "Laravel",
@@ -277,6 +278,7 @@
       "name": "Ways of working",
       "keywords": [
         "Agile/Scrum",
+        "mentoring interns and developers",
         "remote teams in US, Canadian and Australian time zones"
       ]
     },
